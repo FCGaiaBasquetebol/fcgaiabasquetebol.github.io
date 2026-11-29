@@ -87,8 +87,8 @@
 "FC Gaia",
 "Académica Coimbra",
 "Pavilhão Municipal das Pedras - Nelson Cardoso",
-"marcado",
-"",
+"realizado",
+"71-90",
 "1.ª Fase"
 ],
 [
@@ -372,8 +372,8 @@
 "ACADÉMICO",
 "FC Gaia",
 "Pavilhão Mário Navega",
-"marcado",
-"",
+"realizado",
+"39-53",
 "Fase Regular - Grupo A"
 ],
 [
@@ -1664,6 +1664,15 @@
 "name": "Esperanças · 1.ª Fase Série B",
 "rows": [
 [
+"Académica Coimbra",
+7,
+6,
+1,
+13,
+581,
+456
+],
+[
 "ILLIABUM CLUBE/EXITCASA",
 7,
 5,
@@ -1691,15 +1700,6 @@
 363
 ],
 [
-"Académica Coimbra",
-6,
-5,
-1,
-11,
-491,
-385
-],
-[
 "Sangalhos DC",
 7,
 4,
@@ -1719,30 +1719,30 @@
 ],
 [
 "Olivais FC",
-6,
+7,
 4,
-2,
+3,
+11,
+522,
+532
+],
+[
+"CLIP Teams",
+7,
+3,
+4,
 10,
-453,
+512,
 447
 ],
 [
 "FC Gaia",
-5,
-3,
-2,
-8,
-364,
-326
-],
-[
-"CLIP Teams",
 6,
-2,
-4,
-8,
-427,
-378
+3,
+3,
+9,
+435,
+416
 ],
 [
 "FIDES",
@@ -2373,21 +2373,21 @@
 "rows": [
 [
 "FC Gaia",
-2,
-2,
+3,
+3,
 0,
-4,
-109,
-73
+6,
+162,
+112
 ],
 [
 "ACADÉMICO",
-1,
-1,
-0,
 2,
-73,
-41
+1,
+1,
+3,
+112,
+94
 ],
 [
 "GDB Leça",
@@ -5023,7 +5023,7 @@
 "18:30",
 "FC Gaia",
 "Académica Coimbra",
-"",
+"71-90",
 "Pavilhão Municipal das Pedras - Nelson Cardoso"
 ],
 [
@@ -5033,7 +5033,7 @@
 "18:30",
 "Olivais FC",
 "CLIP Teams",
-"",
+"69-85",
 "Pav. Engº Augusto Correia"
 ],
 [
@@ -6020,7 +6020,7 @@
 "18:30",
 "ACADÉMICO",
 "FC Gaia",
-"",
+"39-53",
 "Pavilhão Mário Navega"
 ],
 [

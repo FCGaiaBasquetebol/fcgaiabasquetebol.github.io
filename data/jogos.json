@@ -827,6 +827,96 @@
 "2.ª Fase"
 ],
 [
+"Sub-14 Masc A",
+"Distrital Sub-14 · Grupo M",
+"ABP",
+1178,
+1,
+"2026-12-08",
+"",
+"Guifões SC A",
+"FC Gaia A",
+"Pavilhão Engº António Maia (Guifões)",
+"por marcar",
+"",
+"3.ª Fase"
+],
+[
+"Sub-14 Masc A",
+"Distrital Sub-14 · Grupo M",
+"ABP",
+1180,
+2,
+"2026-12-13",
+"",
+"FC Gaia A",
+"Maia Basket A",
+"Pavilhão Futebol Clube Gaia",
+"por marcar",
+"",
+"3.ª Fase"
+],
+[
+"Sub-14 Masc A",
+"Distrital Sub-14 · Grupo M",
+"ABP",
+1182,
+3,
+"2027-01-09",
+"",
+"FC Gaia A",
+"UAA Aroso A",
+"Pavilhão Futebol Clube Gaia",
+"por marcar",
+"",
+"3.ª Fase"
+],
+[
+"Sub-14 Masc A",
+"Distrital Sub-14 · Grupo M",
+"ABP",
+1184,
+4,
+"2027-01-10",
+"",
+"FC Gaia A",
+"Guifões SC A",
+"Pavilhão Futebol Clube Gaia",
+"por marcar",
+"",
+"3.ª Fase"
+],
+[
+"Sub-14 Masc A",
+"Distrital Sub-14 · Grupo M",
+"ABP",
+1186,
+5,
+"2027-01-16",
+"",
+"Maia Basket A",
+"FC Gaia A",
+"Pavilhão Mun. Nortecoope",
+"por marcar",
+"",
+"3.ª Fase"
+],
+[
+"Sub-14 Masc A",
+"Distrital Sub-14 · Grupo M",
+"ABP",
+1188,
+6,
+"2027-01-17",
+"",
+"UAA Aroso A",
+"FC Gaia A",
+"Escola EB23 Manoel de Oliveira",
+"por marcar",
+"",
+"3.ª Fase"
+],
+[
 "Sub-14 Masc B",
 "Distrital Sub-14 · Grupo E2",
 "ABP",
@@ -2256,6 +2346,48 @@
 416
 ]
 ]
+},
+{
+"phase": "3.ª Fase",
+"name": "Distrital Sub-14 · Grupo M",
+"rows": [
+[
+"FC Gaia A",
+0,
+0,
+0,
+0,
+0,
+0
+],
+[
+"Guifões SC A",
+0,
+0,
+0,
+0,
+0,
+0
+],
+[
+"Maia Basket A",
+0,
+0,
+0,
+0,
+0,
+0
+],
+[
+"UAA Aroso A",
+0,
+0,
+0,
+0,
+0,
+0
+]
+]
 }
 ],
 "Sub-14 Masc B": [
@@ -2751,6 +2883,131 @@
 "CD Póvoa A",
 "79-58",
 "Escola EB23 Manoel de Oliveira"
+]
+]
+},
+{
+"phase": "3.ª Fase",
+"rows": [
+[
+1178,
+1,
+"2026-12-08",
+"",
+"Guifões SC A",
+"FC Gaia A",
+"",
+"Pavilhão Engº António Maia (Guifões)"
+],
+[
+1179,
+1,
+"2026-12-08",
+"",
+"Maia Basket A",
+"UAA Aroso A",
+"",
+"Pavilhão Mun. Nortecoope"
+],
+[
+1180,
+2,
+"2026-12-13",
+"",
+"FC Gaia A",
+"Maia Basket A",
+"",
+"Pavilhão Futebol Clube Gaia"
+],
+[
+1181,
+2,
+"2026-12-13",
+"",
+"UAA Aroso A",
+"Guifões SC A",
+"",
+"Escola EB23 Manoel de Oliveira"
+],
+[
+1182,
+3,
+"2027-01-09",
+"",
+"FC Gaia A",
+"UAA Aroso A",
+"",
+"Pavilhão Futebol Clube Gaia"
+],
+[
+1183,
+3,
+"2027-01-09",
+"",
+"Guifões SC A",
+"Maia Basket A",
+"",
+"Pavilhão Engº António Maia (Guifões)"
+],
+[
+1184,
+4,
+"2027-01-10",
+"",
+"FC Gaia A",
+"Guifões SC A",
+"",
+"Pavilhão Futebol Clube Gaia"
+],
+[
+1185,
+4,
+"2027-01-10",
+"",
+"UAA Aroso A",
+"Maia Basket A",
+"",
+"Escola EB23 Manoel de Oliveira"
+],
+[
+1186,
+5,
+"2027-01-16",
+"",
+"Maia Basket A",
+"FC Gaia A",
+"",
+"Pavilhão Mun. Nortecoope"
+],
+[
+1187,
+5,
+"2027-01-16",
+"",
+"Guifões SC A",
+"UAA Aroso A",
+"",
+"Pavilhão Engº António Maia (Guifões)"
+],
+[
+1188,
+6,
+"2027-01-17",
+"",
+"UAA Aroso A",
+"FC Gaia A",
+"",
+"Escola EB23 Manoel de Oliveira"
+],
+[
+1189,
+6,
+"2027-01-17",
+"",
+"Maia Basket A",
+"Guifões SC A",
+"",
+"Pavilhão Mun. Nortecoope"
 ]
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-11-30",
 "games": [
 [
 "Esperanças",
@@ -2013,39 +2013,39 @@
 "rows": [
 [
 "Maia Basket A/Fisimaia",
-5,
-5,
+6,
+6,
 0,
-10,
-393,
-219
+12,
+455,
+276
 ],
 [
 "FC Porto A",
-5,
+6,
 4,
-1,
-9,
-388,
-230
+2,
+10,
+445,
+292
 ],
 [
 "UAA Aroso A",
-5,
+6,
 3,
-2,
-8,
-320,
-264
+3,
+9,
+379,
+331
 ],
 [
 "Académico A / Ribadouro",
-5,
-2,
+6,
 3,
-7,
-306,
-376
+3,
+9,
+373,
+435
 ],
 [
 "FC Gaia A",
@@ -2230,12 +2230,12 @@
 ],
 [
 "UAA Aroso A",
+6,
 5,
-4,
 1,
-9,
-328,
-260
+11,
+407,
+318
 ],
 [
 "Maia Basket A",
@@ -2248,12 +2248,12 @@
 ],
 [
 "CD Póvoa A",
-5,
+6,
 0,
-5,
-5,
-216,
-337
+6,
+6,
+274,
+416
 ]
 ]
 }
@@ -2310,6 +2310,15 @@
 "name": "Distrital Sub-14 · Grupo L1",
 "rows": [
 [
+"Guifões SC B",
+2,
+2,
+0,
+4,
+141,
+75
+],
+[
 "FC Gaia B",
 2,
 2,
@@ -2337,15 +2346,6 @@
 104
 ],
 [
-"Guifões SC B",
-1,
-1,
-0,
-2,
-62,
-40
-],
-[
 "NCRV B / Longuscar",
 2,
 0,
@@ -2356,12 +2356,12 @@
 ],
 [
 "BC Marco",
-1,
+2,
 0,
-1,
-1,
-0,
-20
+2,
+2,
+35,
+99
 ]
 ]
 }
@@ -2749,7 +2749,7 @@
 "16:30",
 "UAA Aroso A",
 "CD Póvoa A",
-"",
+"79-58",
 "Escola EB23 Manoel de Oliveira"
 ]
 ]
@@ -2871,7 +2871,7 @@
 "15:00",
 "BC Marco",
 "Guifões SC B",
-"",
+"35-79",
 "Pavilhão Engº António Maia (Guifões)"
 ],
 [
@@ -3203,7 +3203,7 @@
 "14:15",
 "Académico A / Ribadouro",
 "UAA Aroso A",
-"",
+"67-59",
 "Pavilhão Mário Navega"
 ],
 [
@@ -3223,7 +3223,7 @@
 "15:00",
 "FC Porto A",
 "Maia Basket A/Fisimaia",
-"",
+"57-62",
 "Escola EB 2.3 Viso (Porto)"
 ],
 [

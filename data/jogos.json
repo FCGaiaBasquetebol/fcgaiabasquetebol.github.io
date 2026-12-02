@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "games": [
 [
 "Esperanças",
@@ -552,8 +552,8 @@
 "Gafanha Rascunhos Urbano",
 "FC Gaia",
 "Pavilhão Desportivo da Gafanha Nazaré",
-"marcado",
-"",
+"realizado",
+"72-103",
 "Taça de Portugal"
 ],
 [
@@ -1182,8 +1182,8 @@
 "Maia Basket A/Fisimaia",
 "FC Gaia A",
 "Pavilhão Mun. Nortecoope",
-"marcado",
-"",
+"realizado",
+"81-31",
 "2.ª Fase"
 ],
 [
@@ -2103,57 +2103,57 @@
 "rows": [
 [
 "Maia Basket A/Fisimaia",
-6,
-6,
+7,
+7,
 0,
-12,
-455,
-276
+14,
+536,
+307
 ],
 [
 "FC Porto A",
-6,
-4,
+7,
+5,
 2,
-10,
-445,
-292
-],
-[
-"UAA Aroso A",
-6,
-3,
-3,
-9,
-379,
-331
+12,
+511,
+337
 ],
 [
 "Académico A / Ribadouro",
-6,
+7,
+4,
 3,
+11,
+459,
+506
+],
+[
+"UAA Aroso A",
+7,
 3,
-9,
-373,
-435
+4,
+10,
+424,
+397
 ],
 [
 "FC Gaia A",
-6,
-1,
-5,
 7,
-287,
-419
+1,
+6,
+8,
+318,
+500
 ],
 [
 "Bolacesto A/Farm. Gândara",
-6,
-1,
-5,
 7,
-294,
-480
+1,
+6,
+8,
+365,
+566
 ]
 ]
 }
@@ -2215,6 +2215,15 @@
 "name": "Distrital Sub-16 · Grupo L2",
 "rows": [
 [
+"CDJ Régio B",
+2,
+2,
+0,
+4,
+137,
+71
+],
+[
 "FC Gaia B",
 2,
 1,
@@ -2224,22 +2233,13 @@
 91
 ],
 [
-"CDJ Régio B",
-1,
-1,
+"UAA Aroso B",
+2,
 0,
 2,
-59,
-33
-],
-[
-"UAA Aroso B",
-1,
-0,
-1,
-1,
-32,
-33
+2,
+70,
+111
 ]
 ]
 }
@@ -3490,7 +3490,7 @@
 "11:00",
 "Bolacesto A/Farm. Gândara",
 "Académico A / Ribadouro",
-"",
+"71-86",
 "Pavilhão Municipal Fernando Gomes"
 ],
 [
@@ -3500,7 +3500,7 @@
 "16:30",
 "UAA Aroso A",
 "FC Porto A",
-"",
+"45-66",
 "Escola EB23 Manoel de Oliveira"
 ],
 [
@@ -3510,7 +3510,7 @@
 "16:45",
 "Maia Basket A/Fisimaia",
 "FC Gaia A",
-"",
+"81-31",
 "Pavilhão Mun. Nortecoope"
 ],
 [
@@ -3742,7 +3742,7 @@
 "14:30",
 "UAA Aroso B",
 "CDJ Régio B",
-"",
+"38-78",
 "Escola EB23 Manoel de Oliveira"
 ],
 [

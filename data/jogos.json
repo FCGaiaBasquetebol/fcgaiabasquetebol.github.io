@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "games": [
 [
 "Esperanças",
@@ -618,6 +618,21 @@
 ],
 [
 "Seniores Masc",
+"Taça de Portugal · 4ª Elim. Norte",
+"FPB",
+3196,
+1,
+"2027-01-10",
+"",
+"Naval",
+"FC Gaia",
+"Escola Dra Cristina Torres",
+"por marcar",
+"",
+"Taça de Portugal"
+],
+[
+"Seniores Masc",
 "CN1 1ª Divisão · Série B",
 "FPB",
 607,
@@ -1013,7 +1028,7 @@
 936,
 4,
 "2026-12-13",
-"09:30",
+"14:45",
 "Guifões SC B",
 "FC Gaia B",
 "Pavilhão Engº António Maia (Guifões)",
@@ -1754,22 +1769,22 @@
 "name": "Esperanças · 1.ª Fase Série B",
 "rows": [
 [
-"Académica Coimbra",
-7,
+"ILLIABUM CLUBE/EXITCASA",
+8,
 6,
-1,
-13,
-581,
-456
+2,
+14,
+682,
+538
 ],
 [
-"ILLIABUM CLUBE/EXITCASA",
-7,
-5,
+"Académica Coimbra",
+8,
+6,
 2,
-12,
-603,
-463
+14,
+656,
+535
 ],
 [
 "Ovarense OLHO MARINHO",
@@ -3185,7 +3200,7 @@
 936,
 4,
 "2026-12-13",
-"09:30",
+"14:45",
 "Guifões SC B",
 "FC Gaia B",
 "",
@@ -5340,7 +5355,7 @@
 "21:30",
 "Académica Coimbra",
 "ILLIABUM CLUBE/EXITCASA",
-"",
+"75-79",
 "Pavilhão Multidesportos Dr. Mário Mexia"
 ],
 [

@@ -1017,8 +1017,8 @@
 "FC Gaia B",
 "Maia Basket B",
 "Pavilhão Futebol Clube Gaia",
-"marcado",
-"",
+"realizado",
+"44-34",
 "2.ª Fase"
 ],
 [
@@ -1347,8 +1347,8 @@
 "FC Gaia B",
 "CDJ Régio B",
 "Pavilhão Futebol Clube Gaia",
-"marcado",
-"",
+"realizado",
+"33-34",
 "2.ª Fase"
 ],
 [
@@ -2231,21 +2231,21 @@
 "rows": [
 [
 "CDJ Régio B",
-2,
-2,
+3,
+3,
 0,
-4,
-137,
-71
+6,
+171,
+104
 ],
 [
 "FC Gaia B",
-2,
-1,
-1,
 3,
-66,
-91
+1,
+2,
+4,
+99,
+125
 ],
 [
 "UAA Aroso B",
@@ -2457,6 +2457,15 @@
 "name": "Distrital Sub-14 · Grupo L1",
 "rows": [
 [
+"FC Gaia B",
+3,
+3,
+0,
+6,
+128,
+76
+],
+[
 "Académico B / Ribadouro",
 3,
 2,
@@ -2475,15 +2484,6 @@
 143
 ],
 [
-"FC Gaia B",
-2,
-2,
-0,
-4,
-84,
-42
-],
-[
 "NCRV B / Longuscar",
 3,
 1,
@@ -2494,12 +2494,12 @@
 ],
 [
 "Maia Basket B",
-2,
-1,
-1,
 3,
-99,
-117
+1,
+2,
+4,
+133,
+161
 ],
 [
 "BC Marco",
@@ -3163,7 +3163,7 @@
 "15:00",
 "FC Gaia B",
 "Maia Basket B",
-"",
+"44-34",
 "Pavilhão Futebol Clube Gaia"
 ],
 [
@@ -3767,7 +3767,7 @@
 "17:00",
 "FC Gaia B",
 "CDJ Régio B",
-"",
+"33-34",
 "Pavilhão Futebol Clube Gaia"
 ],
 [

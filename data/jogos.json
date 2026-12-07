@@ -878,11 +878,11 @@
 1182,
 3,
 "2027-01-09",
-"",
+"15:00",
 "FC Gaia A",
 "UAA Aroso A",
 "Pavilhão Futebol Clube Gaia",
-"por marcar",
+"marcado",
 "",
 "3.ª Fase"
 ],
@@ -1042,11 +1042,11 @@
 "ABP",
 940,
 5,
-"2027-01-09",
-"14:30",
+"2027-01-10",
+"10:30",
 "FC Gaia B",
 "Académico B / Ribadouro",
-"Pavilhão Futebol Clube Gaia",
+"Pavilhão Municipal das Pedras - Nelson Cardoso",
 "marcado",
 "",
 "2.ª Fase"
@@ -2947,8 +2947,8 @@
 [
 1182,
 3,
-"",
-"",
+"2027-01-09",
+"15:00",
 "FC Gaia A",
 "UAA Aroso A",
 "",
@@ -3239,12 +3239,12 @@
 [
 940,
 5,
-"2027-01-09",
-"14:30",
+"2027-01-10",
+"10:30",
 "FC Gaia B",
 "Académico B / Ribadouro",
 "",
-"Pavilhão Futebol Clube Gaia"
+"Pavilhão Municipal das Pedras - Nelson Cardoso"
 ]
 ]
 }

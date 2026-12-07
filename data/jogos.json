@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "games": [
 [
 "Esperanças",
@@ -1787,6 +1787,33 @@
 535
 ],
 [
+"Ovarense OLHO MARINHO",
+8,
+6,
+2,
+14,
+658,
+540
+],
+[
+"SC Beira-Mar",
+7,
+6,
+1,
+13,
+568,
+410
+],
+[
+"UD Oliveirense",
+8,
+5,
+3,
+13,
+526,
+464
+],
+[
 "Olivais FC",
 8,
 5,
@@ -1796,13 +1823,13 @@
 579
 ],
 [
-"Ovarense OLHO MARINHO",
-7,
-5,
-2,
+"Sangalhos DC",
+8,
+4,
+4,
 12,
-572,
-502
+614,
+565
 ],
 [
 "CLIP Teams",
@@ -1812,33 +1839,6 @@
 12,
 570,
 493
-],
-[
-"SC Beira-Mar",
-6,
-5,
-1,
-11,
-489,
-363
-],
-[
-"Sangalhos DC",
-7,
-4,
-3,
-11,
-567,
-503
-],
-[
-"UD Oliveirense",
-7,
-4,
-3,
-11,
-464,
-417
 ],
 [
 "FC Gaia",
@@ -1851,21 +1851,21 @@
 ],
 [
 "FIDES",
-7,
-1,
-6,
 8,
-451,
-532
+1,
+7,
+9,
+498,
+611
 ],
 [
 "CAAS WISIFY",
-7,
-1,
-6,
 8,
-342,
-581
+1,
+7,
+9,
+380,
+667
 ],
 [
 "ACA-Perfil Independente",
@@ -2135,6 +2135,15 @@
 381
 ],
 [
+"UAA Aroso A",
+8,
+4,
+4,
+12,
+472,
+440
+],
+[
 "Académico A / Ribadouro",
 8,
 4,
@@ -2142,15 +2151,6 @@
 12,
 501,
 573
-],
-[
-"UAA Aroso A",
-7,
-3,
-4,
-10,
-424,
-397
 ],
 [
 "FC Gaia A",
@@ -2163,12 +2163,12 @@
 ],
 [
 "Bolacesto A/Farm. Gândara",
-7,
-1,
-6,
 8,
-365,
-566
+1,
+7,
+9,
+408,
+614
 ]
 ]
 }
@@ -3545,7 +3545,7 @@
 "18:30",
 "UAA Aroso A",
 "Bolacesto A/Farm. Gândara",
-"",
+"48-43",
 "Escola EB23 Manoel de Oliveira"
 ],
 [
@@ -5335,7 +5335,7 @@
 "15:30",
 "FIDES",
 "SC Beira-Mar",
-"",
+"47-79",
 "Escola Secundária de Valbom"
 ],
 [
@@ -5345,7 +5345,7 @@
 "16:30",
 "CAAS WISIFY",
 "Ovarense OLHO MARINHO",
-"",
+"38-86",
 "Pavilhão Salesianos do Porto"
 ],
 [
@@ -5385,7 +5385,7 @@
 "20:30",
 "UD Oliveirense",
 "Sangalhos DC",
-"",
+"62-47",
 "Simoldes Arena"
 ],
 [

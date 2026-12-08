@@ -852,8 +852,8 @@
 "Guifões SC A",
 "FC Gaia A",
 "Pavilhão Engº António Maia (Guifões)",
-"marcado",
-"",
+"realizado",
+"64-67",
 "3.ª Fase"
 ],
 [
@@ -2367,40 +2367,40 @@
 "name": "Distrital Sub-14 · Grupo M",
 "rows": [
 [
+"Maia Basket A",
+1,
+1,
+0,
+2,
+73,
+61
+],
+[
 "FC Gaia A",
+1,
+1,
 0,
-0,
-0,
-0,
-0,
-0
+2,
+67,
+64
 ],
 [
 "Guifões SC A",
+1,
 0,
-0,
-0,
-0,
-0,
-0
-],
-[
-"Maia Basket A",
-0,
-0,
-0,
-0,
-0,
-0
+1,
+1,
+64,
+67
 ],
 [
 "UAA Aroso A",
+1,
 0,
-0,
-0,
-0,
-0,
-0
+1,
+1,
+61,
+73
 ]
 ]
 }
@@ -2911,7 +2911,7 @@
 "14:30",
 "Guifões SC A",
 "FC Gaia A",
-"",
+"64-67",
 "Pavilhão Engº António Maia (Guifões)"
 ],
 [
@@ -2921,7 +2921,7 @@
 "14:15",
 "Maia Basket A",
 "UAA Aroso A",
-"",
+"73-61",
 "Pavilhão Mun. Nortecoope"
 ],
 [

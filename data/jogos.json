@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08",
+"updated": "2026-12-10",
 "games": [
 [
 "Esperanças",
@@ -1770,75 +1770,75 @@
 "rows": [
 [
 "ILLIABUM CLUBE/EXITCASA",
-8,
-6,
+9,
+7,
 2,
-14,
-682,
-538
-],
-[
-"Académica Coimbra",
-8,
-6,
-2,
-14,
-656,
-535
+16,
+761,
+585
 ],
 [
 "Ovarense OLHO MARINHO",
-8,
-6,
+9,
+7,
 2,
-14,
-658,
-540
+16,
+738,
+604
 ],
 [
 "SC Beira-Mar",
+8,
 7,
-6,
 1,
-13,
-568,
-410
+15,
+650,
+471
+],
+[
+"Académica Coimbra",
+9,
+6,
+3,
+15,
+720,
+615
 ],
 [
 "UD Oliveirense",
-8,
-5,
+9,
+6,
 3,
-13,
-526,
-464
+15,
+599,
+530
 ],
 [
 "Olivais FC",
-8,
+9,
 5,
-3,
-13,
-609,
-579
+4,
+14,
+675,
+652
 ],
 [
 "Sangalhos DC",
-8,
+9,
 4,
-4,
-12,
-614,
-565
+5,
+13,
+675,
+647
 ],
 [
 "CLIP Teams",
-8,
+9,
 4,
-4,
-12,
-570,
-493
+5,
+13,
+617,
+572
 ],
 [
 "FC Gaia",
@@ -5405,7 +5405,7 @@
 "21:45",
 "Ovarense OLHO MARINHO",
 "Académica Coimbra",
-"",
+"80-64",
 "Arena de Ovar"
 ],
 [
@@ -5415,7 +5415,7 @@
 "21:30",
 "ILLIABUM CLUBE/EXITCASA",
 "CLIP Teams",
-"",
+"79-47",
 "Pavilhão Municipal Capitão Adriano Nordeste"
 ],
 [
@@ -5435,7 +5435,7 @@
 "21:00",
 "Olivais FC",
 "UD Oliveirense",
-"",
+"66-73",
 "Pav. Engº Augusto Correia"
 ],
 [
@@ -5445,7 +5445,7 @@
 "21:45",
 "SC Beira-Mar",
 "Sangalhos DC",
-"",
+"82-61",
 "Pavilhão da Escola Básica 2,3 João Afonso"
 ],
 [

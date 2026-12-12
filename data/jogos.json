@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "games": [
 [
 "Esperanças",
@@ -1677,8 +1677,8 @@
 "USC Paredes",
 "FC Gaia B",
 "Multiusos Rota dos Móveis",
-"marcado",
-"",
+"realizado",
+"31-71",
 "2.ª Fase"
 ]
 ],
@@ -2041,21 +2041,21 @@
 "rows": [
 [
 "FC Gaia B",
-3,
-3,
+4,
+4,
 0,
-6,
-207,
-135
+8,
+278,
+166
 ],
 [
 "USC Paredes",
-2,
-1,
-1,
 3,
-71,
-95
+1,
+2,
+4,
+102,
+166
 ],
 [
 "CPN B / Antarte",
@@ -2529,12 +2529,21 @@
 ],
 [
 "ACADÉMICO",
+3,
 2,
 1,
-1,
-3,
-112,
+5,
+132,
 94
+],
+[
+"Guarda UP",
+2,
+0,
+2,
+2,
+41,
+69
 ],
 [
 "GDB Leça",
@@ -2544,15 +2553,6 @@
 2,
 73,
 133
-],
-[
-"Guarda UP",
-1,
-0,
-1,
-1,
-41,
-49
 ]
 ]
 }
@@ -4321,7 +4321,7 @@
 "21:45",
 "USC Paredes",
 "FC Gaia B",
-"",
+"31-71",
 "Multiusos Rota dos Móveis"
 ],
 [
@@ -6242,7 +6242,7 @@
 "16:30",
 "ACADÉMICO",
 "Guarda UP",
-"",
+"20-0",
 "Pavilhão Mário Navega"
 ],
 [

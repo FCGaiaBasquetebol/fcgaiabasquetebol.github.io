@@ -387,8 +387,8 @@
 "GDB Leça",
 "FC Gaia",
 "Pav. Mun. Leça Palmeira",
-"marcado",
-"",
+"realizado",
+"31-81",
 "Fase Regular - Grupo A"
 ],
 [
@@ -582,8 +582,8 @@
 "FC Gaia",
 "Juvemaia Mecprec",
 "Pavilhão Futebol Clube Gaia",
-"marcado",
-"",
+"realizado",
+"79-54",
 "1.ª Fase"
 ],
 [
@@ -1690,39 +1690,39 @@
 "rows": [
 [
 "SC Beira-Mar",
-8,
-6,
+9,
+7,
 2,
-14,
-642,
-554
-],
-[
-"Juvemaia Mecprec",
-8,
-6,
-2,
-14,
-591,
-593
+16,
+725,
+602
 ],
 [
 "FC Gaia",
+9,
+7,
+2,
+16,
+712,
+580
+],
+[
+"Juvemaia Mecprec",
+9,
+6,
+3,
+15,
+645,
+672
+],
+[
+"Olivais FC",
 8,
 6,
 2,
 14,
-633,
-526
-],
-[
-"Olivais FC",
-7,
-5,
-2,
-12,
-605,
-531
+703,
+611
 ],
 [
 "Académico FC",
@@ -1735,21 +1735,21 @@
 ],
 [
 "AD Sanjoanense",
-7,
+8,
 3,
-4,
-10,
-533,
-562
+5,
+11,
+581,
+645
 ],
 [
 "FIDES",
-8,
-1,
-7,
 9,
-592,
-698
+1,
+8,
+10,
+672,
+796
 ],
 [
 "Gafanha Rascunhos Urbano",
@@ -1841,6 +1841,15 @@
 572
 ],
 [
+"FIDES",
+9,
+2,
+7,
+11,
+568,
+670
+],
+[
 "FC Gaia",
 7,
 3,
@@ -1850,22 +1859,13 @@
 474
 ],
 [
-"FIDES",
-8,
-1,
-7,
-9,
-498,
-611
-],
-[
 "CAAS WISIFY",
-8,
-1,
-7,
 9,
-380,
-667
+1,
+8,
+10,
+439,
+737
 ],
 [
 "ACA-Perfil Independente",
@@ -2118,12 +2118,12 @@
 "rows": [
 [
 "Maia Basket A/Fisimaia",
-8,
-8,
+9,
+9,
 0,
-16,
-603,
-349
+18,
+684,
+395
 ],
 [
 "FC Porto A",
@@ -2136,12 +2136,12 @@
 ],
 [
 "UAA Aroso A",
-8,
+9,
 4,
-4,
-12,
-472,
-440
+5,
+13,
+518,
+521
 ],
 [
 "Académico A / Ribadouro",
@@ -2520,39 +2520,39 @@
 "rows": [
 [
 "FC Gaia",
-3,
-3,
+4,
+4,
 0,
-6,
-162,
-112
+8,
+243,
+143
 ],
 [
 "ACADÉMICO",
+4,
 3,
-2,
 1,
-5,
-132,
-94
+7,
+179,
+129
 ],
 [
 "Guarda UP",
-2,
+3,
 0,
-2,
-2,
-41,
-69
+3,
+3,
+76,
+116
 ],
 [
 "GDB Leça",
-2,
+3,
 0,
-2,
-2,
-73,
-133
+3,
+3,
+104,
+214
 ]
 ]
 }
@@ -3575,7 +3575,7 @@
 "18:45",
 "Maia Basket A/Fisimaia",
 "UAA Aroso A",
-"",
+"81-46",
 "Pavilhão Municipal Nogueira da Maia"
 ],
 [
@@ -4668,7 +4668,7 @@
 "18:00",
 "FC Gaia",
 "Juvemaia Mecprec",
-"",
+"79-54",
 "Pavilhão Futebol Clube Gaia"
 ],
 [
@@ -4678,7 +4678,7 @@
 "18:30",
 "SC Beira-Mar",
 "AD Sanjoanense",
-"",
+"83-48",
 "Pavilhão Aristides Hall - Universidade de Aveiro"
 ],
 [
@@ -4698,7 +4698,7 @@
 "18:30",
 "Olivais FC",
 "FIDES",
-"",
+"98-80",
 "Pav. Engº Augusto Correia"
 ],
 [
@@ -5395,7 +5395,7 @@
 "20:15",
 "FIDES",
 "CAAS WISIFY",
-"",
+"70-59",
 "Escola Secundária de Valbom"
 ],
 [
@@ -6302,7 +6302,7 @@
 "18:30",
 "Guarda UP",
 "ACADÉMICO",
-"",
+"35-47",
 "Pavilhão Escola Secundária da Sé - Guarda"
 ],
 [
@@ -6312,7 +6312,7 @@
 "21:00",
 "GDB Leça",
 "FC Gaia",
-"",
+"31-81",
 "Pav. Mun. Leça Palmeira"
 ],
 [

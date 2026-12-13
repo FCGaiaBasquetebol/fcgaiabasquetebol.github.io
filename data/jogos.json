@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12",
+"updated": "2026-12-13",
 "games": [
 [
 "Esperanças",
@@ -867,8 +867,8 @@
 "FC Gaia A",
 "Maia Basket A",
 "Pavilhão Futebol Clube Gaia",
-"marcado",
-"",
+"realizado",
+"60-54",
 "3.ª Fase"
 ],
 [
@@ -1227,8 +1227,8 @@
 "FC Gaia A",
 "Académico A / Ribadouro",
 "Pavilhão Futebol Clube Gaia",
-"marcado",
-"",
+"realizado",
+"48-71",
 "2.ª Fase"
 ],
 [
@@ -2135,6 +2135,15 @@
 381
 ],
 [
+"Académico A / Ribadouro",
+9,
+5,
+4,
+14,
+572,
+621
+],
+[
 "UAA Aroso A",
 9,
 4,
@@ -2144,22 +2153,13 @@
 521
 ],
 [
-"Académico A / Ribadouro",
-8,
-4,
-4,
-12,
-501,
-573
-],
-[
 "FC Gaia A",
-8,
-1,
-7,
 9,
-362,
-586
+1,
+8,
+10,
+410,
+657
 ],
 [
 "Bolacesto A/Farm. Gândara",
@@ -2367,22 +2367,22 @@
 "name": "Distrital Sub-14 · Grupo M",
 "rows": [
 [
-"Maia Basket A",
-1,
-1,
-0,
+"FC Gaia A",
 2,
-73,
-61
+2,
+0,
+4,
+127,
+118
 ],
 [
-"FC Gaia A",
-1,
-1,
-0,
+"Maia Basket A",
 2,
-67,
-64
+1,
+1,
+3,
+127,
+121
 ],
 [
 "Guifões SC A",
@@ -2931,7 +2931,7 @@
 "09:00",
 "FC Gaia A",
 "Maia Basket A",
-"",
+"60-54",
 "Pavilhão Futebol Clube Gaia"
 ],
 [
@@ -3565,7 +3565,7 @@
 "11:00",
 "FC Gaia A",
 "Académico A / Ribadouro",
-"",
+"48-71",
 "Pavilhão Futebol Clube Gaia"
 ],
 [

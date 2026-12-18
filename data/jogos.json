@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "games": [
 [
 "Esperanças",
@@ -132,8 +132,8 @@
 "UD Oliveirense",
 "FC Gaia",
 "Simoldes Arena",
-"marcado",
-"",
+"realizado",
+"56-59",
 "1.ª Fase"
 ],
 [
@@ -1787,6 +1787,15 @@
 604
 ],
 [
+"UD Oliveirense",
+10,
+6,
+4,
+16,
+655,
+589
+],
+[
 "SC Beira-Mar",
 8,
 7,
@@ -1803,15 +1812,6 @@
 15,
 720,
 615
-],
-[
-"UD Oliveirense",
-9,
-6,
-3,
-15,
-599,
-530
 ],
 [
 "Sangalhos DC",
@@ -1832,6 +1832,15 @@
 733
 ],
 [
+"FC Gaia",
+9,
+5,
+4,
+14,
+644,
+555
+],
+[
 "CLIP Teams",
 9,
 4,
@@ -1839,15 +1848,6 @@
 13,
 617,
 572
-],
-[
-"FC Gaia",
-8,
-4,
-4,
-12,
-585,
-499
 ],
 [
 "FIDES",
@@ -5495,7 +5495,7 @@
 "21:45",
 "UD Oliveirense",
 "FC Gaia",
-"",
+"56-59",
 "Simoldes Arena"
 ],
 [

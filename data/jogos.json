@@ -597,8 +597,8 @@
 "SC Beira-Mar",
 "FC Gaia",
 "Pavilhão Aristides Hall - Universidade de Aveiro",
-"marcado",
-"",
+"realizado",
+"69-70",
 "1.ª Fase"
 ],
 [
@@ -1689,22 +1689,22 @@
 "name": "CN1 · 1.ª Fase Série B",
 "rows": [
 [
-"SC Beira-Mar",
-9,
-7,
+"FC Gaia",
+10,
+8,
 2,
-16,
-725,
-602
+18,
+782,
+649
 ],
 [
-"FC Gaia",
-9,
+"SC Beira-Mar",
+10,
 7,
-2,
-16,
-712,
-580
+3,
+17,
+794,
+672
 ],
 [
 "Juvemaia Mecprec",
@@ -1735,12 +1735,21 @@
 ],
 [
 "AD Sanjoanense",
-8,
+9,
 3,
-5,
+6,
+12,
+662,
+728
+],
+[
+"Gafanha Rascunhos Urbano",
+10,
+1,
+9,
 11,
-581,
-645
+719,
+885
 ],
 [
 "FIDES",
@@ -1750,15 +1759,6 @@
 10,
 672,
 796
-],
-[
-"Gafanha Rascunhos Urbano",
-9,
-0,
-9,
-9,
-636,
-804
 ]
 ]
 }
@@ -4728,7 +4728,7 @@
 "18:30",
 "SC Beira-Mar",
 "FC Gaia",
-"",
+"69-70",
 "Pavilhão Aristides Hall - Universidade de Aveiro"
 ],
 [
@@ -4738,7 +4738,7 @@
 "18:30",
 "Gafanha Rascunhos Urbano",
 "AD Sanjoanense",
-"",
+"83-81",
 "Pavilhão Desportivo da Gafanha Nazaré"
 ],
 [

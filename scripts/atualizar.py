@@ -55,7 +55,11 @@ def nome_equipa(name):
     """A fonte às vezes escreve o clube em maiúsculas ('FC GAIA'): normaliza para 'FC Gaia'
     (mantendo o resto, ex.: 'FC GAIA A' -> 'FC Gaia A'). Os outros nomes ficam como vêm."""
     n = norm(name)
-    return re.sub(r"^fc gaia\b", "FC Gaia", n, flags=re.I) if is_gaia(n) else n
+    if not is_gaia(n):
+        return n
+    # patrocinador no nome ('FC Gaia A / Avicasal'): fica 'FC Gaia A', para reconhecer a equipa A/B
+    n = re.sub(r"\s*/.*$", "", n)
+    return re.sub(r"^fc gaia\b", "FC Gaia", n, flags=re.I)
 
 
 def phase_and_group(title, cup=False):

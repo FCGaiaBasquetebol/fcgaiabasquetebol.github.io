@@ -1512,8 +1512,8 @@
 "ACR Vigorosa",
 "FC Gaia A",
 "Pavilhão Escola EB23 Prof. Napoleão de Sousa Marques",
-"marcado",
-"",
+"realizado",
+"37-73",
 "2.ª Fase"
 ],
 [
@@ -1527,8 +1527,8 @@
 "FC Gaia A",
 "CDJ Régio",
 "Pavilhão Municipal das Pedras - Nelson Cardoso",
-"marcado",
-"",
+"realizado",
+"100-26",
 "2.ª Fase"
 ],
 [
@@ -1537,11 +1537,11 @@
 "ABP",
 605,
 9,
-"2026-12-18",
-"21:00",
+"2026-12-20",
+"17:00",
 "FC Porto 2",
 "FC Gaia A",
-"Gim. do Lagarteiro",
+"Escola EB 2.3 Viso (Porto)",
 "marcado",
 "",
 "2.ª Fase"
@@ -1927,58 +1927,58 @@
 "name": "Distrital Sub-18 · Grupo I",
 "rows": [
 [
-"FC Gaia A",
-6,
-6,
-0,
-12,
-447,
-283
+"Aroso A Realvitur Angola",
+9,
+8,
+1,
+17,
+647,
+421
 ],
 [
-"Aroso A Realvitur Angola",
-6,
-5,
-1,
-11,
-411,
-279
+"FC Gaia A",
+8,
+8,
+0,
+16,
+620,
+346
 ],
 [
 "CLIP Teams",
-6,
-3,
-3,
 9,
-407,
-366
+5,
+4,
+14,
+621,
+542
 ],
 [
 "FC Porto 2",
-5,
-3,
-2,
 8,
-317,
-270
+4,
+4,
+12,
+508,
+469
 ],
 [
 "CDJ Régio",
-6,
+9,
 1,
-5,
-7,
-287,
-437
+8,
+10,
+423,
+716
 ],
 [
 "ACR Vigorosa",
-7,
+9,
 0,
-7,
-7,
-317,
-551
+9,
+9,
+393,
+718
 ]
 ]
 }
@@ -3995,12 +3995,12 @@
 [
 594,
 5,
-"",
-"",
+"2026-12-17",
+"21:00",
 "FC Porto 2",
 "CLIP Teams",
-"",
-"Gim. do Lagarteiro"
+"50-73",
+"Escola EB 2.3 Viso (Porto)"
 ],
 [
 595,
@@ -4049,7 +4049,7 @@
 "21:15",
 "ACR Vigorosa",
 "FC Gaia A",
-"",
+"37-73",
 "Pavilhão Escola EB23 Prof. Napoleão de Sousa Marques"
 ],
 [
@@ -4059,7 +4059,7 @@
 "22:00",
 "CLIP Teams",
 "Aroso A Realvitur Angola",
-"",
+"59-70",
 "Colégio Luso Internacional do Porto"
 ],
 [
@@ -4069,7 +4069,7 @@
 "18:00",
 "CDJ Régio",
 "FC Porto 2",
-"",
+"54-97",
 "Pavilhão Desportos de Vila do Conde"
 ],
 [
@@ -4079,7 +4079,7 @@
 "21:45",
 "FC Gaia A",
 "CDJ Régio",
-"",
+"100-26",
 "Pavilhão Municipal das Pedras - Nelson Cardoso"
 ],
 [
@@ -4099,18 +4099,18 @@
 "20:00",
 "FC Porto 2",
 "Aroso A Realvitur Angola",
-"",
-"Gim. do Lagarteiro"
+"44-72",
+"Escola EB 2.3 Viso (Porto)"
 ],
 [
 605,
 9,
-"2026-12-18",
-"21:00",
+"2026-12-20",
+"17:00",
 "FC Porto 2",
 "FC Gaia A",
 "",
-"Gim. do Lagarteiro"
+"Escola EB 2.3 Viso (Porto)"
 ],
 [
 606,
@@ -4119,7 +4119,7 @@
 "21:30",
 "CDJ Régio",
 "CLIP Teams",
-"",
+"56-82",
 "Pavilhão Desportos de Vila do Conde"
 ],
 [
@@ -4129,7 +4129,7 @@
 "21:30",
 "Aroso A Realvitur Angola",
 "ACR Vigorosa",
-"",
+"94-39",
 "Escola EB23 Manoel de Oliveira"
 ],
 [

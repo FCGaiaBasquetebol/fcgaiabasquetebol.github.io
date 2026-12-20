@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "games": [
 [
 "Esperanças",
@@ -1726,12 +1726,12 @@
 ],
 [
 "Académico FC",
-9,
+10,
 5,
-4,
-14,
-767,
-731
+5,
+15,
+861,
+833
 ],
 [
 "AD Sanjoanense",
@@ -1743,6 +1743,15 @@
 728
 ],
 [
+"FIDES",
+10,
+2,
+8,
+12,
+774,
+890
+],
+[
 "Gafanha Rascunhos Urbano",
 10,
 1,
@@ -1750,15 +1759,6 @@
 11,
 719,
 885
-],
-[
-"FIDES",
-9,
-1,
-8,
-10,
-672,
-796
 ]
 ]
 }
@@ -1770,21 +1770,21 @@
 "rows": [
 [
 "ILLIABUM CLUBE/EXITCASA",
-9,
-7,
+10,
+8,
 2,
-16,
-761,
-585
+18,
+858,
+642
 ],
 [
 "Ovarense OLHO MARINHO",
-9,
-7,
+10,
+8,
 2,
-16,
-738,
-604
+18,
+821,
+671
 ],
 [
 "UD Oliveirense",
@@ -1842,12 +1842,12 @@
 ],
 [
 "CLIP Teams",
-9,
+10,
 4,
-5,
-13,
-617,
-572
+6,
+14,
+684,
+655
 ],
 [
 "FIDES",
@@ -1869,12 +1869,12 @@
 ],
 [
 "ACA-Perfil Independente",
-9,
+10,
 0,
-9,
-9,
-406,
-851
+10,
+10,
+463,
+948
 ]
 ]
 }
@@ -4718,7 +4718,7 @@
 "20:45",
 "FIDES",
 "Académico FC",
-"",
+"102-94",
 "Escola Secundária de Valbom"
 ],
 [
@@ -5475,7 +5475,7 @@
 "20:30",
 "CLIP Teams",
 "Ovarense OLHO MARINHO",
-"",
+"67-83",
 "Colégio Luso Internacional do Porto"
 ],
 [
@@ -5485,7 +5485,7 @@
 "11:30",
 "ACA-Perfil Independente",
 "ILLIABUM CLUBE/EXITCASA",
-"",
+"57-97",
 "Pavilhão Gimnodesportivo Alfenense"
 ],
 [

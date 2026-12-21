@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "games": [
 [
 "Esperanças",
@@ -1542,8 +1542,8 @@
 "FC Porto 2",
 "FC Gaia A",
 "Escola EB 2.3 Viso (Porto)",
-"marcado",
-"",
+"realizado",
+"59-65",
 "2.ª Fase"
 ],
 [
@@ -1787,6 +1787,24 @@
 671
 ],
 [
+"SC Beira-Mar",
+9,
+8,
+1,
+17,
+750,
+516
+],
+[
+"Académica Coimbra",
+10,
+7,
+3,
+17,
+802,
+681
+],
+[
 "UD Oliveirense",
 10,
 6,
@@ -1794,24 +1812,6 @@
 16,
 655,
 589
-],
-[
-"SC Beira-Mar",
-8,
-7,
-1,
-15,
-650,
-471
-],
-[
-"Académica Coimbra",
-9,
-6,
-3,
-15,
-720,
-615
 ],
 [
 "Sangalhos DC",
@@ -1851,21 +1851,21 @@
 ],
 [
 "FIDES",
-9,
+10,
 2,
-7,
-11,
-568,
-670
+8,
+12,
+634,
+752
 ],
 [
 "CAAS WISIFY",
-9,
-1,
-8,
 10,
-439,
-737
+1,
+9,
+11,
+484,
+837
 ],
 [
 "ACA-Perfil Independente",
@@ -1927,6 +1927,15 @@
 "name": "Distrital Sub-18 · Grupo I",
 "rows": [
 [
+"FC Gaia A",
+9,
+9,
+0,
+18,
+685,
+405
+],
+[
 "Aroso A Realvitur Angola",
 9,
 8,
@@ -1934,15 +1943,6 @@
 17,
 647,
 421
-],
-[
-"FC Gaia A",
-8,
-8,
-0,
-16,
-620,
-346
 ],
 [
 "CLIP Teams",
@@ -1955,12 +1955,12 @@
 ],
 [
 "FC Porto 2",
-8,
+9,
 4,
-4,
-12,
-508,
-469
+5,
+13,
+567,
+534
 ],
 [
 "CDJ Régio",
@@ -2049,22 +2049,22 @@
 166
 ],
 [
-"USC Paredes",
-3,
-1,
-2,
+"CPN B / Antarte",
 4,
-102,
-166
+1,
+3,
+5,
+198,
+217
 ],
 [
-"CPN B / Antarte",
+"USC Paredes",
+4,
+1,
 3,
-0,
-3,
-3,
-136,
-184
+5,
+135,
+228
 ]
 ]
 }
@@ -2538,21 +2538,21 @@
 ],
 [
 "Guarda UP",
+4,
+1,
 3,
-0,
-3,
-3,
-76,
-116
+5,
+145,
+139
 ],
 [
 "GDB Leça",
-3,
+4,
 0,
-3,
-3,
-104,
-214
+4,
+4,
+127,
+283
 ]
 ]
 }
@@ -4109,7 +4109,7 @@
 "17:00",
 "FC Porto 2",
 "FC Gaia A",
-"",
+"59-65",
 "Escola EB 2.3 Viso (Porto)"
 ],
 [
@@ -4331,7 +4331,7 @@
 "14:30",
 "CPN B / Antarte",
 "USC Paredes",
-"",
+"62-33",
 "Pavilhão Municipal Ermesinde"
 ]
 ]
@@ -5455,7 +5455,7 @@
 "16:30",
 "SC Beira-Mar",
 "CAAS WISIFY",
-"",
+"100-45",
 "Pavilhão da Escola Básica 2,3 João Afonso"
 ],
 [
@@ -5465,7 +5465,7 @@
 "15:00",
 "Académica Coimbra",
 "FIDES",
-"",
+"82-66",
 "Pavilhão Engº Jorge Anjinho"
 ],
 [
@@ -6282,7 +6282,7 @@
 "14:30",
 "Guarda UP",
 "GDB Leça",
-"",
+"69-23",
 "Pavilhão Escola Secundária da Sé - Guarda"
 ],
 [

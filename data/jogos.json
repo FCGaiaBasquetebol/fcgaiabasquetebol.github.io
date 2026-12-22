@@ -147,8 +147,8 @@
 "FC Gaia",
 "SC Beira-Mar",
 "Pavilhão Futebol Clube Gaia",
-"marcado",
-"",
+"realizado",
+"61-75",
 "1.ª Fase"
 ],
 [
@@ -1769,6 +1769,15 @@
 "name": "Esperanças · 1.ª Fase Série B",
 "rows": [
 [
+"SC Beira-Mar",
+10,
+9,
+1,
+19,
+825,
+577
+],
+[
 "ILLIABUM CLUBE/EXITCASA",
 10,
 8,
@@ -1785,15 +1794,6 @@
 18,
 821,
 671
-],
-[
-"SC Beira-Mar",
-9,
-8,
-1,
-17,
-750,
-516
 ],
 [
 "Académica Coimbra",
@@ -1814,15 +1814,6 @@
 589
 ],
 [
-"Sangalhos DC",
-10,
-5,
-5,
-15,
-756,
-708
-],
-[
 "Olivais FC",
 10,
 5,
@@ -1832,13 +1823,22 @@
 733
 ],
 [
-"FC Gaia",
-9,
+"Sangalhos DC",
+10,
 5,
-4,
-14,
-644,
-555
+5,
+15,
+756,
+708
+],
+[
+"FC Gaia",
+10,
+5,
+5,
+15,
+705,
+630
 ],
 [
 "CLIP Teams",
@@ -4975,7 +4975,7 @@
 "20:45",
 "FC Gaia",
 "SC Beira-Mar",
-"",
+"61-75",
 "Pavilhão Futebol Clube Gaia"
 ],
 [
@@ -5871,7 +5871,7 @@
 [
 2777,
 17,
-"2027-02-24",
+"2027-02-26",
 "21:45",
 "SC Beira-Mar",
 "Ovarense OLHO MARINHO",
